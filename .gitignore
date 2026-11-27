@@ -10,3 +10,4 @@ cache
 __pycache__
 *.log
 sample-data/
+.DS_Store
