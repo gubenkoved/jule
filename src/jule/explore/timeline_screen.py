@@ -3,7 +3,7 @@ from typing import List, Dict
 
 import pandasql
 from textual.app import ComposeResult
-from textual.widgets import LoadingIndicator, Footer, Static
+from textual.widgets import LoadingIndicator, Footer
 
 from jule.explore.breadcrumb_widget import Breadcrumb
 from jule.explore.common import (

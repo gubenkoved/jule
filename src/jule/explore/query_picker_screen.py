@@ -1,5 +1,4 @@
 import copy
-from pathlib import Path
 from typing import Dict
 
 from textual import on
